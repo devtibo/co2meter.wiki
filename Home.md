@@ -11,8 +11,8 @@ For the moment only work on linux!!
 Nominal view:
 ![screenshot](https://github.com/devtibo/co2meter/blob/master/screenshots/screenshot.png)
 Tray icon:
-![AlertMode]https://github.com/devtibo/co2meter/blob/master/screenshots/screenshotTray.png)
+![AlertMode](https://github.com/devtibo/co2meter/blob/master/screenshots/screenshotTray.png)
 Over Level view:
 ![AlertMode](https://github.com/devtibo/co2meter/blob/master/screenshots/screenshotAlert.png)
 Tray Alert:
-![AlertMode]https://github.com/devtibo/co2meter/blob/master/screenshots/screenshotTrayMessage.png)
+![AlertMode](https://github.com/devtibo/co2meter/blob/master/screenshots/screenshotTrayMessage.png)
